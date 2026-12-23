@@ -1,0 +1,107 @@
+{
+  "id": "youtube-shorts",
+  "name": "YouTube Shorts",
+  "color": "#ff0000",
+  "homeUrl": "https://studio.youtube.com/",
+  "publishUrl": "https://studio.youtube.com/",
+  "version": "0.1.0",
+  "author": "MultiPublish",
+  "contentTypes": [
+    "video"
+  ],
+  "login": {
+    "hosts": [
+      "studio.youtube.com"
+    ],
+    "loggedOutPathPattern": "^/(signin|ServiceLogin|logout|login)(/|$)",
+    "loginSelectors": [
+      "form[action*=\"ServiceLogin\"]",
+      "a[href*=\"ServiceLogin\"]",
+      "ytcp-button[id=\"sign-in\"]"
+    ],
+    "loginTextPatterns": [
+      "Sign in to YouTube Studio",
+      "Use your Google Account",
+      "Sign in with your Google Account"
+    ]
+  },
+  "publish": {
+    "steps": [
+      {
+        "action": "upload",
+        "file": "video",
+        "selector": "input[type=\"file\"]",
+        "accept": "video",
+        "timeout": 60000
+      },
+      {
+        "action": "waitFor",
+        "selector": "ytcp-uploads-dialog, ytcp-video-upload-panel, #title-textbox [contenteditable=\"true\"]",
+        "timeout": 180000
+      },
+      {
+        "action": "fill",
+        "selector": "#title-textbox [contenteditable=\"true\"], #title-textarea #textbox, #title-textbox #textbox",
+        "target": "contenteditable",
+        "text": "{{title}}",
+        "timeout": 60000,
+        "verify": false
+      },
+      {
+        "action": "fill",
+        "selector": "#description-textbox [contenteditable=\"true\"], #description-textarea #textbox, #description-textbox #textbox",
+        "target": "contenteditable",
+        "text": "{{description}}\n{{topics}}",
+        "timeout": 30000,
+        "verify": false,
+        "optional": true
+      },
+      {
+        "action": "click",
+        "text": "No, it's not made for kids",
+        "exact": true,
+        "timeout": 10000,
+        "optional": true
+      },
+      {
+        "action": "click",
+        "text": "Next",
+        "exact": true,
+        "timeout": 20000,
+        "waitAfter": 1500
+      },
+      {
+        "action": "click",
+        "text": "Next",
+        "exact": true,
+        "timeout": 20000,
+        "waitAfter": 1500
+      },
+      {
+        "action": "click",
+        "text": "Next",
+        "exact": true,
+        "timeout": 15000,
+        "optional": true,
+        "waitAfter": 1500
+      },
+      {
+        "action": "click",
+        "selector": "ytcp-button#done-button, #done-button",
+        "timeout": 60000,
+        "waitAfter": 3000
+      }
+    ],
+    "verify": {
+      "url": "https://studio.youtube.com/",
+      "timeout": 180000,
+      "interval": 5000
+    },
+    "timeouts": {
+      "pageLoad": 60000,
+      "default": 20000,
+      "upload": 600000,
+      "verify": 240000
+    }
+  }
+}

@@ -1,0 +1,600 @@
+{
+  "schemaVersion": 2,
+  "engine": "^2.0.0",
+  "id": "bilibili",
+  "version": "2.0.0",
+  "name": "哔哩哔哩",
+  "color": "#00aeec",
+  "homeUrl": "https://member.bilibili.com/",
+  "publishUrl": "https://member.bilibili.com/platform/upload/video/frame",
+  "author": "MultiPublish",
+  "contentTypes": [
+    "video"
+  ],
+  "capabilities": {
+    "schedule": true,
+    "declareOriginal": false,
+    "cover": true,
+    "verifyOriginal": false
+  },
+  "login": {},
+  "publish": {
+    "gates": [],
+    "steps": [],
+    "timeouts": {
+      "pageLoad": 60000,
+      "default": 15000,
+      "upload": 600000,
+      "verify": 180000
+    },
+    "verify": {
+      "url": "https://member.bilibili.com/platform/upload-manager/article",
+      "timeoutMs": 180000,
+      "intervalMs": 5000
+    }
+  },
+  "keywords": {
+    "titleHints": [
+      "标题",
+      "稿件标题",
+      "视频标题"
+    ],
+    "descriptionHints": [
+      "更全面",
+      "相关信息",
+      "视频"
+    ],
+    "tagHints": [
+      "话题",
+      "标签"
+    ],
+    "publishButtons": [
+      "发布",
+      "立即发布",
+      "确认发布",
+      "投稿",
+      "立即投稿",
+      "提交发布",
+      "发表"
+    ],
+    "scheduleSubmitButtons": [
+      "定时发布",
+      "预约发布",
+      "发布",
+      "立即发布",
+      "确认发布",
+      "提交发布",
+      "投稿",
+      "立即投稿",
+      "发表"
+    ],
+    "confirmPublishButtons": [
+      "确认发布",
+      "确认",
+      "继续发布"
+    ],
+    "scheduleSuccessWords": [
+      "定时发布成功",
+      "预约发布成功",
+      "作品已提交定时",
+      "已设定定时发布"
+    ],
+    "submitPendingWords": [
+      "提交中...",
+      "正在提交",
+      "投稿处理中"
+    ],
+    "readyChallengeWords": [
+      "扫码登录",
+      "验证码",
+      "安全验证",
+      "重新登录"
+    ],
+    "challengeWords": [
+      "验证码",
+      "安全验证",
+      "扫码验证",
+      "手机验证",
+      "短信验证",
+      "完成验证"
+    ],
+    "smsChallengeWords": [
+      "请完成短信验证",
+      "短信验证码",
+      "获取验证码"
+    ],
+    "smsChallengeLabel": [
+      "请完成短信验证"
+    ],
+    "getCodeButtons": [
+      "获取验证码"
+    ],
+    "smsMarks": [
+      "短信验证",
+      "短信验证码"
+    ],
+    "successWords": [
+      "发布成功",
+      "投稿成功",
+      "稿件投递成功",
+      "发表成功",
+      "作品发布成功",
+      "提交成功",
+      "已发布"
+    ],
+    "failedWords": [
+      "发布失败",
+      "投稿失败",
+      "上传失败",
+      "提交失败"
+    ],
+    "uploadingWords": [
+      "上传中",
+      "正在上传",
+      "转码中",
+      "上传进度",
+      "文件上传中",
+      "处理中"
+    ],
+    "weixinUploadingWords": [
+      "上传中",
+      "正在上传",
+      "转码中",
+      "上传进度",
+      "处理中"
+    ],
+    "uploadFailedWords": [
+      "上传失败",
+      "转码失败",
+      "无视频流信息"
+    ],
+    "uploadSuccessWords": [
+      "上传成功"
+    ],
+    "uploadDoneWords": [
+      "上传完成",
+      "视频已上传",
+      "转码完成",
+      "视频预览"
+    ],
+    "douyinBusyWords": [
+      "上传过程中",
+      "文件解析中",
+      "文件解析",
+      "解析中",
+      "上传中",
+      "正在上传",
+      "转码中",
+      "上传进度",
+      "文件上传中"
+    ],
+    "xhsReadyWords": [
+      "视频文件",
+      "重新上传",
+      "检测为高清视频"
+    ],
+    "loginTextWords": [
+      "扫码登录",
+      "手机号登录",
+      "验证码登录",
+      "QQ登录",
+      "微信登录",
+      "APP扫一扫登录"
+    ],
+    "verifyLoginWords": [
+      "扫码登录",
+      "手机号登录",
+      "验证码登录",
+      "短信登录",
+      "密码登录",
+      "立即登录"
+    ],
+    "originalCheckboxWords": [
+      "声明原创",
+      "原创声明",
+      "原创"
+    ],
+    "originalExpanderWords": [
+      "更多设置",
+      "更多选项",
+      "高级设置",
+      "作品声明",
+      "同步发布",
+      "同步到",
+      "全部设置"
+    ],
+    "originalBodyWords": [
+      "声明原创",
+      "原创声明",
+      "标记为原创",
+      "作品声明"
+    ],
+    "originalWord": [
+      "原创"
+    ],
+    "originalSnippetWords": [
+      "原创",
+      "声明"
+    ],
+    "verifyEditEntries": [
+      "编辑",
+      "编辑笔记",
+      "编辑作品"
+    ],
+    "verifyPublishedTabs": [
+      "已发布"
+    ],
+    "verifyNotesEntries": [
+      "笔记管理"
+    ],
+    "deleteEntryWords": [
+      "删除作品"
+    ],
+    "deleteConfirmButtons": [
+      "确认删除",
+      "确认",
+      "确定",
+      "删除"
+    ],
+    "spaLoadFailedWords": [
+      "应用加载失败，请刷新重试",
+      "页面加载失败",
+      "加载失败，请重试"
+    ],
+    "coverEntryWords": [
+      "上传封面",
+      "设置封面",
+      "更换封面",
+      "选择封面",
+      "编辑封面",
+      "视频封面"
+    ],
+    "coverLocalTabWords": [
+      "本地上传"
+    ],
+    "coverLocalActionWords": [
+      "本地上传",
+      "本地上传图片",
+      "上传图片",
+      "从本地选择",
+      "选择本地图片"
+    ],
+    "coverLocalChooserButtons": [
+      "点击上传",
+      "上传图片",
+      "上传封面",
+      "选择图片",
+      "本地上传"
+    ],
+    "coverLocalChooseWords": [
+      "本地上传",
+      "本地上传图片",
+      "点击上传",
+      "上传图片",
+      "从本地选择"
+    ],
+    "coverNextWords": [
+      "下一步"
+    ],
+    "coverConfirmWords": [
+      "裁剪完成",
+      "完成",
+      "确定",
+      "保存"
+    ],
+    "coverFinalConfirmWords": [
+      "确定"
+    ],
+    "coverCancelWords": [
+      "取消",
+      "关闭"
+    ],
+    "coverAppliedWords": [
+      "裁剪完成",
+      "完成后无法继续编辑",
+      "更换封面",
+      "重新上传封面"
+    ],
+    "coverEditingWords": [
+      "封面编辑",
+      "完成后无法继续编辑"
+    ],
+    "coverPendingConfirmWords": [
+      "完成后无法继续编辑"
+    ],
+    "coverPromptWords": [
+      "清晰美观的封面",
+      "上传封面"
+    ],
+    "coverFieldLabelWords": [
+      "封面"
+    ],
+    "coverModalWords": [
+      "封面截取",
+      "完成后无法继续编辑"
+    ],
+    "coverModalLocalWords": [
+      "封面截取",
+      "本地上传"
+    ],
+    "coverParseWords": [
+      "解析中"
+    ],
+    "coverLocalSemanticWords": [
+      "本地",
+      "图片",
+      "上传",
+      "选择"
+    ],
+    "coverChooseActions": [
+      "选择封面",
+      "上传封面",
+      "本地上传",
+      "点击上传"
+    ],
+    "coverPickTexts": [
+      "选择封面"
+    ],
+    "coverDialogConfirmWords": [
+      "我知道了",
+      "知道了"
+    ],
+    "imageWords": [
+      "封面",
+      "图片"
+    ],
+    "videoWords": [
+      "视频"
+    ],
+    "uploadButtonDouyin": [
+      "上传视频",
+      "点击上传",
+      "选择视频",
+      "上传"
+    ],
+    "uploadButtonToutiaoCover": [
+      "本地上传",
+      "上传图片",
+      "点击上传",
+      "上传封面"
+    ],
+    "uploadButtonDefault": [
+      "上传视频",
+      "点击上传",
+      "选择文件"
+    ],
+    "staleDraftPromptWords": [
+      "本地浏览器存在"
+    ],
+    "staleDraftConfirmWords": [
+      "未提交"
+    ],
+    "staleDraftDismissButtons": [
+      "不用了",
+      "放弃草稿",
+      "重新投稿"
+    ],
+    "declarationPlaceholders": [
+      "创建声明",
+      "创作声明",
+      "自制声明"
+    ],
+    "declarationFieldHints": [
+      "创作声明"
+    ],
+    "declarationInputPlaceholders": [
+      "请选择符合您视频内容的创作声明"
+    ],
+    "declarationWarningWords": [
+      "请添加创作声明",
+      "请选择创作声明",
+      "创作声明不能为空"
+    ],
+    "declarationOptions": [
+      "含AI生成内容",
+      "内容无需标注"
+    ],
+    "editorReadyWords": [
+      "立即投稿",
+      "投稿类型",
+      "自制声明",
+      "添加标签",
+      "视频封面",
+      "添加封面",
+      "封面制作"
+    ],
+    "uploadStartWords": [
+      "上传中",
+      "正在上传",
+      "剩余时间",
+      "上传速度",
+      "上传进度",
+      "正在转码",
+      "转码中",
+      "上传完成",
+      "秒传",
+      "上传成功",
+      "视频预览"
+    ],
+    "uploadPollEditorWords": [
+      "立即投稿",
+      "投稿类型",
+      "自制声明",
+      "视频封面",
+      "添加标签"
+    ],
+    "uploadAnchorWords": [
+      "立即投稿",
+      "投稿类型"
+    ],
+    "uploadPollDoneWords": [
+      "上传完成",
+      "已上传",
+      "视频预览"
+    ],
+    "uploadPollingWords": [
+      "上传中",
+      "剩余时间",
+      "当前速度",
+      "上传进度"
+    ],
+    "uploadEditorWords": [
+      "稿件标题",
+      "立即投稿",
+      "投稿类型",
+      "添加标签"
+    ],
+    "uploadOngoingWords": [
+      "上传中",
+      "当前速度",
+      "剩余时间"
+    ],
+    "staleInputMarks": [
+      "draft",
+      "history",
+      "old",
+      "stale",
+      "草稿",
+      "历史",
+      "旧稿",
+      "已上传"
+    ],
+    "uploadInputHints": [
+      "upload",
+      "video",
+      "drag",
+      "上传",
+      "视频",
+      "拖拽"
+    ],
+    "uploadAppearedWords": [
+      "上传视频",
+      "点击上传",
+      "选择视频",
+      "拖拽",
+      "上传文件"
+    ],
+    "uploadClickButtons": [
+      "上传视频",
+      "点击上传视频",
+      "选择视频",
+      "点击上传",
+      "上传文件",
+      "选择文件"
+    ],
+    "uploadFallbackActionWords": [
+      "上传",
+      "选择",
+      "拖拽"
+    ],
+    "uploadFallbackFileWords": [
+      "视频",
+      "文件",
+      "video",
+      "upload"
+    ],
+    "uploadSnapshotWords": [
+      "上传",
+      "投稿",
+      "拖拽",
+      "选择",
+      "视频"
+    ],
+    "uploadDiagWords": [
+      "上传",
+      "选择",
+      "拖拽"
+    ],
+    "uploadLandingWords": [
+      "点击上传或将视频拖拽到此区域"
+    ],
+    "replaceVideoWords": [
+      "更换视频"
+    ],
+    "cleanupUploadingWords": [
+      "上传中"
+    ],
+    "cleanupDoneWords": [
+      "上传完成",
+      "更换视频"
+    ],
+    "deleteButtonWords": [
+      "删除"
+    ],
+    "deleteClassWords": [
+      "delete",
+      "close",
+      "remove"
+    ],
+    "publishReadyButtons": [
+      "立即投稿",
+      "投稿",
+      "发布"
+    ],
+    "submitButtons": [
+      "立即投稿"
+    ],
+    "submitConfirmButtons": [
+      "确定",
+      "确认投稿",
+      "继续投稿"
+    ],
+    "submitSuccessWords": [
+      "投稿成功",
+      "稿件投递成功",
+      "投递成功",
+      "成功投稿"
+    ],
+    "coverSyncConfirmButtons": [
+      "确认同步"
+    ],
+    "coverEntryButtons": [
+      "添加封面",
+      "添加主封面",
+      "封面设置",
+      "更换封面"
+    ],
+    "coverLegacyActions": [
+      "添加主封面",
+      "添加封面",
+      "封面设置",
+      "更换封面",
+      "上传封面",
+      "本地上传",
+      "点击上传"
+    ],
+    "coverLegacyConfirmButtons": [
+      "确定",
+      "保存",
+      "完成",
+      "应用"
+    ],
+    "coverUploadButtons": [
+      "上传封面"
+    ],
+    "coverEditorDoneButtons": [
+      "完成"
+    ],
+    "coverEditorTitleWords": [
+      "封面制作"
+    ],
+    "coverBlockedToastWords": [
+      "请先上传封面",
+      "请上传首页推荐",
+      "请上传个人空间",
+      "请添加主封面",
+      "请上传png或jpg",
+      "最大只能上传",
+      "图片解析失败",
+      "图片加载失败",
+      "封面体积过大"
+    ],
+    "smsVerifyWords": [
+      "请完成短信验证"
+    ],
+    "scheduleOnWords": [
+      "定时发布时间",
+      "预约发布时间"
+    ]
+  }
+}

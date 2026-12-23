@@ -1,0 +1,112 @@
+{
+  "id": "instagram-reels",
+  "name": "Instagram Reels",
+  "color": "#e1306c",
+  "homeUrl": "https://www.instagram.com/",
+  "publishUrl": "https://www.instagram.com/",
+  "version": "0.1.0",
+  "author": "MultiPublish",
+  "contentTypes": [
+    "video"
+  ],
+  "login": {
+    "hosts": [
+      "www.instagram.com",
+      "instagram.com"
+    ],
+    "loggedOutPathPattern": "^/(accounts/login|accounts/emailsignup|login|signup)(/|$)",
+    "loginSelectors": [
+      "form#loginForm",
+      "input[name=\"username\"]",
+      "a[href=\"/accounts/login/\"]"
+    ],
+    "loginTextPatterns": [
+      "Log into Instagram",
+      "Log in to Instagram",
+      "Create new account"
+    ]
+  },
+  "publish": {
+    "steps": [
+      {
+        "action": "waitFor",
+        "selector": "svg[aria-label=\"New post\"], svg[aria-label=\"Create\"], [aria-label=\"New post\"]",
+        "timeout": 60000
+      },
+      {
+        "action": "click",
+        "selector": "svg[aria-label=\"New post\"], svg[aria-label=\"Create\"], [aria-label=\"New post\"]",
+        "timeout": 20000,
+        "waitAfter": 1200
+      },
+      {
+        "action": "click",
+        "text": "Post",
+        "exact": true,
+        "timeout": 8000,
+        "optional": true,
+        "waitAfter": 800
+      },
+      {
+        "action": "click",
+        "text": "Select from computer",
+        "timeout": 8000,
+        "optional": true,
+        "waitAfter": 800
+      },
+      {
+        "action": "upload",
+        "file": "video",
+        "selector": "input[type=\"file\"]",
+        "accept": "video",
+        "timeout": 60000
+      },
+      {
+        "action": "click",
+        "text": "Next",
+        "exact": true,
+        "timeout": 60000,
+        "waitAfter": 1500
+      },
+      {
+        "action": "click",
+        "text": "Next",
+        "exact": true,
+        "timeout": 20000,
+        "optional": true,
+        "waitAfter": 1500
+      },
+      {
+        "action": "waitFor",
+        "selector": "textarea[aria-label*=\"caption\" i], div[contenteditable=\"true\"][aria-label*=\"caption\" i], div[contenteditable=\"true\"][data-lexical-editor=\"true\"]",
+        "timeout": 30000
+      },
+      {
+        "action": "fill",
+        "selector": "textarea[aria-label*=\"caption\" i], div[contenteditable=\"true\"][aria-label*=\"caption\" i], div[contenteditable=\"true\"][data-lexical-editor=\"true\"]",
+        "text": "{{title}}\n{{description}}\n{{topics}}",
+        "timeout": 30000,
+        "verify": false
+      },
+      {
+        "action": "click",
+        "text": "Share",
+        "exact": true,
+        "timeout": 300000,
+        "waitAfter": 3000
+      }
+    ],
+    "verify": {
+      "url": "https://www.instagram.com/",
+      "timeout": 180000,
+      "interval": 5000,
+      "titleTrimLength": 30
+    },
+    "timeouts": {
+      "pageLoad": 60000,
+      "default": 20000,
+      "upload": 600000,
+      "verify": 240000
+    }
+  }
+}

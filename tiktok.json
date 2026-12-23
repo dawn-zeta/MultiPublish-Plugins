@@ -1,0 +1,71 @@
+{
+  "id": "tiktok",
+  "name": "TikTok",
+  "color": "#fe2c55",
+  "homeUrl": "https://www.tiktok.com/tiktokstudio",
+  "publishUrl": "https://www.tiktok.com/tiktokstudio/upload?from=upload&tab=video",
+  "version": "0.1.0",
+  "author": "MultiPublish",
+  "contentTypes": [
+    "video"
+  ],
+  "login": {
+    "hosts": [
+      "www.tiktok.com",
+      "tiktok.com"
+    ],
+    "loggedOutPathPattern": "^/(login|signup|passport|auth)(/|$)",
+    "loginSelectors": [
+      "[data-e2e=\"login-modal\"]",
+      "[data-e2e=\"login-container\"]",
+      "form[action*=\"login\"]"
+    ],
+    "loginTextPatterns": [
+      "Log in to TikTok",
+      "Sign up for TikTok",
+      "Log in or sign up"
+    ]
+  },
+  "publish": {
+    "steps": [
+      {
+        "action": "upload",
+        "file": "video",
+        "selector": "input[type=\"file\"]",
+        "accept": "video",
+        "timeout": 60000
+      },
+      {
+        "action": "waitFor",
+        "selector": "div[contenteditable=\"true\"], .public-DraftEditor-content, div[data-e2e=\"caption-input\"]",
+        "timeout": 180000
+      },
+      {
+        "action": "fill",
+        "selector": "div[data-e2e=\"caption-input\"] [contenteditable=\"true\"], div[contenteditable=\"true\"]",
+        "target": "contenteditable",
+        "text": "{{title}} {{description}} {{topics}}",
+        "timeout": 60000,
+        "verify": false
+      },
+      {
+        "action": "click",
+        "text": "Post",
+        "exact": true,
+        "timeout": 300000,
+        "waitAfter": 3000
+      }
+    ],
+    "verify": {
+      "url": "https://www.tiktok.com/tiktokstudio/content",
+      "timeout": 180000,
+      "interval": 5000
+    },
+    "timeouts": {
+      "pageLoad": 60000,
+      "default": 20000,
+      "upload": 600000,
+      "verify": 240000
+    }
+  }
+}

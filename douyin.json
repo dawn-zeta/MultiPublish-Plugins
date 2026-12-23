@@ -1,0 +1,383 @@
+{
+  "schemaVersion": 2,
+  "engine": "^2.0.0",
+  "id": "douyin",
+  "version": "2.0.0",
+  "name": "抖音",
+  "color": "#111827",
+  "homeUrl": "https://creator.douyin.com/",
+  "publishUrl": "https://creator.douyin.com/creator-micro/content/upload",
+  "author": "MultiPublish",
+  "contentTypes": [
+    "video"
+  ],
+  "capabilities": {
+    "schedule": true,
+    "declareOriginal": true,
+    "cover": true,
+    "verifyOriginal": true
+  },
+  "login": {},
+  "publish": {
+    "gates": [],
+    "steps": [],
+    "timeouts": {
+      "pageLoad": 60000,
+      "default": 15000,
+      "upload": 600000,
+      "verify": 180000
+    },
+    "verify": {
+      "url": "https://creator.douyin.com/creator-micro/content/manage",
+      "titleTrimLength": 30,
+      "timeoutMs": 180000,
+      "intervalMs": 5000
+    }
+  },
+  "keywords": {
+    "titleHints": [
+      "标题",
+      "作品名称"
+    ],
+    "descriptionHints": [
+      "简介",
+      "描述",
+      "正文",
+      "内容"
+    ],
+    "tagHints": [
+      "话题",
+      "标签"
+    ],
+    "publishButtons": [
+      "发布"
+    ],
+    "scheduleSubmitButtons": [
+      "定时发布",
+      "预约发布",
+      "发布",
+      "立即发布",
+      "确认发布",
+      "提交发布",
+      "投稿",
+      "立即投稿",
+      "发表"
+    ],
+    "confirmPublishButtons": [
+      "确认发布",
+      "确认",
+      "继续发布"
+    ],
+    "scheduleSuccessWords": [
+      "定时发布成功",
+      "预约发布成功",
+      "作品已提交定时",
+      "已设定定时发布"
+    ],
+    "submitPendingWords": [
+      "提交中...",
+      "正在提交",
+      "投稿处理中"
+    ],
+    "readyChallengeWords": [
+      "扫码登录",
+      "验证码",
+      "安全验证",
+      "重新登录"
+    ],
+    "challengeWords": [
+      "验证码",
+      "安全验证",
+      "扫码验证",
+      "手机验证",
+      "短信验证",
+      "完成验证"
+    ],
+    "smsChallengeWords": [
+      "请完成短信验证",
+      "短信验证码",
+      "获取验证码"
+    ],
+    "smsChallengeLabel": [
+      "请完成短信验证"
+    ],
+    "getCodeButtons": [
+      "获取验证码"
+    ],
+    "smsMarks": [
+      "短信验证",
+      "短信验证码"
+    ],
+    "successWords": [
+      "发布成功",
+      "投稿成功",
+      "稿件投递成功",
+      "发表成功",
+      "作品发布成功",
+      "提交成功",
+      "已发布"
+    ],
+    "failedWords": [
+      "发布失败",
+      "投稿失败",
+      "上传失败",
+      "提交失败"
+    ],
+    "uploadingWords": [
+      "上传中",
+      "正在上传",
+      "转码中",
+      "上传进度",
+      "文件上传中",
+      "处理中"
+    ],
+    "weixinUploadingWords": [
+      "上传中",
+      "正在上传",
+      "转码中",
+      "上传进度",
+      "处理中"
+    ],
+    "uploadFailedWords": [
+      "上传失败",
+      "重新上传并"
+    ],
+    "uploadSuccessWords": [
+      "上传成功"
+    ],
+    "uploadDoneWords": [
+      "上传成功",
+      "上传完成",
+      "视频文件",
+      "重新上传",
+      "更换视频",
+      "移除视频",
+      "视频上传信息",
+      "封面预览"
+    ],
+    "douyinBusyWords": [
+      "上传过程中",
+      "文件解析中",
+      "文件解析",
+      "解析中",
+      "上传中",
+      "正在上传",
+      "转码中",
+      "上传进度",
+      "文件上传中"
+    ],
+    "xhsReadyWords": [
+      "视频文件",
+      "重新上传",
+      "检测为高清视频"
+    ],
+    "loginTextWords": [
+      "扫码登录",
+      "手机号登录",
+      "验证码登录",
+      "QQ登录",
+      "微信登录",
+      "APP扫一扫登录"
+    ],
+    "verifyLoginWords": [
+      "扫码登录",
+      "手机号登录",
+      "验证码登录",
+      "短信登录",
+      "密码登录",
+      "立即登录"
+    ],
+    "originalCheckboxWords": [
+      "声明原创",
+      "原创声明",
+      "原创"
+    ],
+    "originalExpanderWords": [
+      "更多设置",
+      "更多选项",
+      "高级设置",
+      "作品声明",
+      "同步发布",
+      "同步到",
+      "全部设置"
+    ],
+    "originalBodyWords": [
+      "声明原创",
+      "原创声明",
+      "标记为原创",
+      "作品声明"
+    ],
+    "originalWord": [
+      "原创"
+    ],
+    "originalSnippetWords": [
+      "原创",
+      "声明"
+    ],
+    "verifyEditEntries": [
+      "编辑作品",
+      "编辑"
+    ],
+    "verifyPublishedTabs": [
+      "已发布"
+    ],
+    "verifyNotesEntries": [
+      "笔记管理"
+    ],
+    "deleteEntryWords": [
+      "删除作品"
+    ],
+    "deleteConfirmButtons": [
+      "确认删除",
+      "确认",
+      "确定",
+      "删除"
+    ],
+    "spaLoadFailedWords": [
+      "应用加载失败，请刷新重试",
+      "页面加载失败",
+      "加载失败，请重试"
+    ],
+    "coverEntryWords": [
+      "上传封面",
+      "设置封面",
+      "更换封面",
+      "选择封面",
+      "编辑封面",
+      "视频封面"
+    ],
+    "coverLocalTabWords": [
+      "本地上传"
+    ],
+    "coverLocalActionWords": [
+      "本地上传",
+      "本地上传图片",
+      "上传图片",
+      "从本地选择",
+      "选择本地图片"
+    ],
+    "coverLocalChooserButtons": [
+      "点击上传",
+      "上传图片",
+      "上传封面",
+      "选择图片",
+      "本地上传"
+    ],
+    "coverLocalChooseWords": [
+      "本地上传",
+      "本地上传图片",
+      "点击上传",
+      "上传图片",
+      "从本地选择"
+    ],
+    "coverNextWords": [
+      "下一步"
+    ],
+    "coverConfirmWords": [
+      "裁剪完成",
+      "完成",
+      "确定",
+      "保存"
+    ],
+    "coverFinalConfirmWords": [
+      "确定"
+    ],
+    "coverCancelWords": [
+      "取消",
+      "关闭"
+    ],
+    "coverAppliedWords": [
+      "裁剪完成",
+      "完成后无法继续编辑",
+      "更换封面",
+      "重新上传封面"
+    ],
+    "coverEditingWords": [
+      "封面编辑",
+      "完成后无法继续编辑"
+    ],
+    "coverPendingConfirmWords": [
+      "完成后无法继续编辑"
+    ],
+    "coverPromptWords": [
+      "清晰美观的封面",
+      "上传封面"
+    ],
+    "coverFieldLabelWords": [
+      "封面"
+    ],
+    "coverModalWords": [
+      "封面截取",
+      "完成后无法继续编辑"
+    ],
+    "coverModalLocalWords": [
+      "封面截取",
+      "本地上传"
+    ],
+    "coverParseWords": [
+      "解析中"
+    ],
+    "coverLocalSemanticWords": [
+      "本地",
+      "图片",
+      "上传",
+      "选择"
+    ],
+    "coverChooseActions": [
+      "选择封面",
+      "上传封面",
+      "本地上传",
+      "点击上传"
+    ],
+    "coverPickTexts": [
+      "选择封面"
+    ],
+    "coverDialogConfirmWords": [
+      "我知道了",
+      "知道了"
+    ],
+    "imageWords": [
+      "封面",
+      "图片"
+    ],
+    "videoWords": [
+      "视频"
+    ],
+    "uploadButtonDouyin": [
+      "上传视频",
+      "点击上传",
+      "选择视频",
+      "上传"
+    ],
+    "uploadButtonToutiaoCover": [
+      "本地上传",
+      "上传图片",
+      "点击上传",
+      "上传封面"
+    ],
+    "uploadButtonDefault": [
+      "上传视频",
+      "点击上传",
+      "选择文件"
+    ],
+    "douyinTitleHints": [
+      "作品标题"
+    ],
+    "scheduleLabels": [
+      "定时发布"
+    ],
+    "scheduleTimePlaceholders": [
+      "日期和时间"
+    ],
+    "douyinSuccessTips": [
+      "发布成功",
+      "作品已发布",
+      "发布完成",
+      "提交成功",
+      "已发布作品"
+    ],
+    "douyinUploadFailedTips": [
+      "上传失败"
+    ]
+  }
+}

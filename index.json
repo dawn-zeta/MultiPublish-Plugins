@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-23T13:31:42.351Z",
+  "plugins": [
+    {
+      "id": "tiktok",
+      "version": "0.1.0",
+      "file": "tiktok.json",
+      "sha256": "309daa4cdd3f91d11a12927687499c3627c05f8819ea6253606e0cf41fec295c",
+      "engine": "^2.0.0",
+      "notes": "海外平台预设插件配置"
+    },
+    {
+      "id": "youtube-shorts",
+      "version": "0.1.0",
+      "file": "youtube-shorts.json",
+      "sha256": "23cffaa975337ac82bdd5f9cc1f51cfd8373f6066d545f33cb9a9c934e3a1f38",
+      "engine": "^2.0.0",
+      "notes": "海外平台预设插件配置"
+    },
+    {
+      "id": "instagram-reels",
+      "version": "0.1.0",
+      "file": "instagram-reels.json",
+      "sha256": "8d3ab82ec6ec8e3211a012751510be80ea5128073dddb66a0641777db8c65e67",
+      "engine": "^2.0.0",
+      "notes": "海外平台预设插件配置"
+    },
+    {
+      "id": "douyin",
+      "version": "2.0.0",
+      "file": "douyin.json",
+      "sha256": "02fbec615b013ff68c9a97bfadc5373ad86af41f3d4ce96a299e1be9e8285468",
+      "engine": "^2.0.0",
+      "notes": "内置平台 v2 基础清单"
+    },
+    {
+      "id": "kuaishou",
+      "version": "2.0.0",
+      "file": "kuaishou.json",
+      "sha256": "405b6e75e7a0f23d341e46a0da1793b1915291b2113edeb994c1e5b3da5758c1",
+      "engine": "^2.0.0",
+      "notes": "内置平台 v2 基础清单"
+    },
+    {
+      "id": "xiaohongshu",
+      "version": "2.0.0",
+      "file": "xiaohongshu.json",
+      "sha256": "f829111c08dc84309e648bcbdadb706ad33b7e3409e3cfa7de8a0265b3f54342",
+      "engine": "^2.0.0",
+      "notes": "内置平台 v2 基础清单"
+    },
+    {
+      "id": "toutiao",
+      "version": "2.0.0",
+      "file": "toutiao.json",
+      "sha256": "253cc65f43689bff84a78512fdd67f311b769e9e009de7c2b5708c592c751672",
+      "engine": "^2.0.0",
+      "notes": "内置平台 v2 基础清单"
+    },
+    {
+      "id": "weixin",
+      "version": "2.0.0",
+      "file": "weixin.json",
+      "sha256": "93ae25f69f0904e629ced17d53166a48953f25c6de83905fd2cd0637dc43461f",
+      "engine": "^2.0.0",
+      "notes": "内置平台 v2 基础清单"
+    },
+    {
+      "id": "bilibili",
+      "version": "2.0.0",
+      "file": "bilibili.json",
+      "sha256": "02b3662e960fffc6973eaa9a27dff9443180cf2217713dc7064832edd2f0c030",
+      "engine": "^2.0.0",
+      "notes": "内置平台 v2 基础清单"
+    },
+    {
+      "id": "qqmedia",
+      "version": "2.0.0",
+      "file": "qqmedia.json",
+      "sha256": "db9bfdf7bec88f2c830b071ed47fcb1e9759bd60731d2dc4e4f2da70e5bc4991",
+      "engine": "^2.0.0",
+      "notes": "内置平台 v2 基础清单"
+    }
+  ]
+}
